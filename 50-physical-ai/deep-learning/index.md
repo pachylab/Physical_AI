@@ -20,3 +20,4 @@
 
 - KANT CH4 신경망·CNN·Transformer; CH2 51–52; 밑바닥부터 시작하는 딥러닝 1 (보조)
 - [교재 대응표](../../99-references/index.md)
+- [밑바닥부터 시작하는 딥러닝 1 — 장별 스터디](../../95-book-studies/artificial-intelligence/deep-learning-from-scratch-1/index.md)

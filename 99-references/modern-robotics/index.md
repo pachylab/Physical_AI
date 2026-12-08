@@ -1,6 +1,7 @@
 # Modern Robotics — 교재 대응표
 
 - [자료 목차](../index.md)
+- [장별 스터디 및 진도](../../95-book-studies/robotics/modern-robotics/index.md)
 - Kevin M. Lynch, Frank C. Park, Modern Robotics: Mechanics, Planning, and Control (2017)
 - [공식 강의 및 절별 목차](https://modernrobotics.northwestern.edu/nu-gm-book-resource/)
 - [공식 책·소프트웨어 자료](https://hades.mech.northwestern.edu/index.php/Modern_Robotics)

@@ -10,4 +10,5 @@
 - [시스템 통합·안전·보안 | Systems Engineering](70-systems-engineering/index.md)
 - [로봇 플랫폼 및 응용 | Platforms & Applications](80-platforms-applications/index.md)
 - [실습·연구·포트폴리오 | Engineering Lab](90-engineering-lab/index.md)
+- [교재별 학습 | Book Studies](95-book-studies/index.md)
 - [교재 대응표 및 자료](99-references/index.md)
